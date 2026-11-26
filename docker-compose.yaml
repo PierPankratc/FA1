@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  advertisement-service:
+    build: .
+    container_name: advertisement-service
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
